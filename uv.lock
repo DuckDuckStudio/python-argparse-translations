@@ -81,16 +81,16 @@ wheels = [
 
 [[package]]
 name = "catfood"
-version = "2.3.1"
+version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama" },
     { name = "requests" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/12/fe/adc0c6977d049333e5eee3da1502b0af5913638e03512abfeb3983143b9d/catfood-2.3.1.tar.gz", hash = "sha256:63f3b3aaca6c88a545967e7d96884b77959795c769599a8a13a3dea6da02a4df", size = 13827, upload-time = "2026-11-21T13:09:02.021Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2c/3d/f494a2c85452616d3402eb544ebf88d0bfe7dc77ddfe75ad0ba5f5ef2aac/catfood-3.0.0.tar.gz", hash = "sha256:5aa34168a9b19bdeef42aa474ec25ffc18068e9c4c4d0d528d5d6953ad853fe4", size = 12483, upload-time = "2026-12-02T22:51:57.108Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ec/93/35771663b1ca9efda5cb08073ee2548cfb6ecd287fc0b5002222161de255/catfood-2.3.1-py3-none-any.whl", hash = "sha256:b757e14a5f697336e44b97131863b1a35a8811468a03e20be26d884dcca423e5", size = 15166, upload-time = "2026-11-21T13:09:00.772Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/07/ebab67d3613356f9218b8f07e1527a28120848d704ca454471e5dac5dc31/catfood-3.0.0-py3-none-any.whl", hash = "sha256:1428e34fd7b00d33fbceda9857b878675edf21004fefc6a7d75858dbeb819198", size = 15707, upload-time = "2026-12-02T22:51:56.127Z" },
 ]
 
 [[package]]
@@ -603,7 +603,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "catfood", specifier = "~=2.3.1" },
+    { name = "catfood", specifier = "~=3.0.0" },
     { name = "pytest", specifier = "~=9.2.0" },
 ]
 
